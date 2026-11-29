@@ -6,6 +6,6 @@
     "start": "windsor serve"
   },
   "dependencies": {
-    "windsor": "file:../windsor/js"
+    "windsor": "file:../../windsor/js"
   }
 }
