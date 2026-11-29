@@ -1,0 +1,11 @@
+{
+  "name": "Contobile",
+  "private": true,
+  "scripts": {
+    "build": "windsor build",
+    "start": "windsor serve"
+  },
+  "dependencies": {
+    "windsor": "file:../windsor/js"
+  }
+}
